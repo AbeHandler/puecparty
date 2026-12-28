@@ -56,14 +56,14 @@ deploy_lambda:
 
     echo "Confirmed: fcqprocessor is now running the local awslambda.py"
 
-# Deploy index.html to the puecparty Netlify site and confirm the live page
+# Deploy index.html to the fcqbrowser Netlify site and confirm the live page
 # matches the local file (ignoring the comment Netlify injects).
 deploy_frontend:
     #!/usr/bin/env bash
     set -euo pipefail
 
     SITE_ID=51478252-5854-4975-8aef-97b24e7dee8b
-    SITE_URL=https://puecparty.netlify.app/
+    SITE_URL=https://fcqbrowser.netlify.app/
     BUILD_DIR=$(mktemp -d)
 
     trap 'rm -rf "$BUILD_DIR"' EXIT

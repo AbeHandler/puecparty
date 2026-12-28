@@ -3,9 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PUEC</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥳</text></svg>">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <title>FCQ Browser</title>
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://d3js.org/d3.v7.min.js"></script>
     <style>
         body {
@@ -439,8 +438,8 @@
             <div style="display: flex; justify-content: center; width: 100%;">
                 <div class="card" style="width: 900px;">
                     <div class="card-header">
-                        <h1 class="mb-0">PUEC Party 🥳</h1>
-                        <p class="mb-0 mt-2">Process Faculty Course Questionnaires</p>
+                        <h1 class="mb-0">FCQ Browser</h1>
+                        <p class="mb-0 mt-2">Analyze Faculty Course Questionnaires</p>
                         <p class="mb-0 mt-1" style="font-size: 0.75em; color: #9ca3af;">Data current as of <span id="latestTerm">&hellip;</span></p>
                         <p class="mb-0 mt-1" style="font-size: 0.75em; color: #9ca3af;">Based on raw data available <a href="https://www.colorado.edu/fcq/media/42" target="_blank" style="color: #6b7280; text-decoration: underline;">here</a></p>
                     </div>
@@ -985,7 +984,7 @@
 
                             <div class="d-grid">
                                 <button type="submit" class="btn btn-primary btn-lg" id="submitBtn">
-                                    Process FCQs
+                                    Analyze FCQs
                                 </button>
                             </div>
 
@@ -2178,7 +2177,7 @@
                 `;
             } finally {
                 submitBtn.disabled = false;
-                submitBtn.innerHTML = 'Get report';
+                submitBtn.innerHTML = 'Analyze FCQs';
             }
         });
         

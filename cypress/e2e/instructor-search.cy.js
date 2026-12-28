@@ -80,10 +80,10 @@ describe('Instructor Search Functionality', () => {
 
   it('should verify the page loads correctly', () => {
     // Check that the page title is correct
-    cy.title().should('eq', 'PUEC')
+    cy.title().should('eq', 'FCQ Browser')
 
     // Check that the main heading is visible
-    cy.contains('PUEC Party').should('be.visible')
+    cy.contains('FCQ Browser').should('be.visible')
 
     // Check that the form exists
     cy.get('#filterForm').should('exist')
